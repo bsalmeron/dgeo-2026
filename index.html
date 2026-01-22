@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>D’GEO Soluciones | Geotecnia, Laboratorio y Construcción</title>
+  <meta name="description" content="D’GEO Soluciones: investigación geotécnica, laboratorio, diseño y construcción. Solicite cotización o contáctenos por WhatsApp." />
+
+  <meta property="og:title" content="D’GEO Soluciones | Geotecnia" />
+  <meta property="og:description" content="Servicios de geotecnia, laboratorio y soluciones para proyectos." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-placeholder.jpg" />
+
+  <link rel="icon" href="assets/favicon-placeholder.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+
+  <!-- Header sticky -->
+  <header class="site-header" data-elevate>
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Ir al inicio">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span class="brand-text">
+          <strong>D’GEO</strong>
+          <small>Soluciones en Geotecnia</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+          <span class="sr-only">Abrir menú</span>
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+        </button>
+
+        <div id="navMenu" class="nav-menu">
+          <a href="#home" class="nav-link">Inicio</a>
+          <a href="#services" class="nav-link">Servicios</a>
+          <a href="#projects" class="nav-link">Casos / Proyectos</a>
+          <a href="#about" class="nav-link">Sobre Nosotros</a>
+          <a href="#contact" class="nav-link">Contacto</a>
+        </div>
+      </nav>
+
+      <div class="header-cta">
+        <!-- TODO: Reemplazar número real -->
+        <a class="btn btn-ghost" href="https://wa.me/0000000000" target="_blank" rel="noopener">
+          WhatsApp
+        </a>
+        <a class="btn btn-primary" href="#contact">
+          Solicitar cotización
+        </a>
+
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Cambiar tema">
+          <span class="theme-toggle-icon" aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú móvil -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#home" class="mobile-link">Inicio</a>
+        <a href="#services" class="mobile-link">Servicios</a>
+        <a href="#projects" class="mobile-link">Casos / Proyectos</a>
+        <a href="#about" class="mobile-link">Sobre Nosotros</a>
+        <a href="#contact" class="mobile-link">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="badge" data-animate>Geotecnia • Laboratorio • Construcción</p>
+
+          <h1 class="hero-title" data-animate>
+            Estudiamos el terreno para proteger tu proyecto.
+          </h1>
+
+          <p class="hero-subtitle" data-animate>
+            Con el objetivo de identificar y definir características físico-mecánicas de suelos y macizos rocosos,
+            y la determinación de parámetros para modelar procesos geotécnicos.
+          </p>
+
+          <div class="hero-actions" data-animate>
+            <a class="btn btn-primary" href="#contact">Solicitar cotización</a>
+            <a class="btn btn-secondary" href="#services">Ver servicios</a>
+          </div>
+
+          <ul class="hero-highlights" data-animate>
+            <li><span class="dot"></span>Control y verificación en campo</li>
+            <li><span class="dot"></span>Datos que construyen decisiones</li>
+            <li><span class="dot"></span>Equipo técnico especializado</li>
+          </ul>
+        </div>
+
+        <div class="hero-media" data-animate>
+          <!-- Carousel (vanilla, sin libs) -->
+          <div class="carousel" data-carousel aria-label="Galería principal">
+            <div class="carousel-track" data-carousel-track>
+              <figure class="carousel-slide">
+                <img src="assets/terreno.jpg" alt="Estudio del terreno en campo" loading="lazy" />
+                <figcaption>Estudiamos el terreno</figcaption>
+              </figure>
+              <figure class="carousel-slide">
+                <img src="assets/tecnologia.jpg" alt="Tecnología que avanza" loading="lazy" />
+                <figcaption>Tecnología que avanza</figcaption>
+              </figure>
+              <figure class="carousel-slide">
+                <img src="assets/expertos.jpg" alt="Expertos que inspiran" loading="lazy" />
+                <figcaption>Expertos que inspiran</figcaption>
+              </figure>
+            </div>
+
+            <button class="carousel-btn prev" type="button" data-carousel-prev aria-label="Anterior">‹</button>
+            <button class="carousel-btn next" type="button" data-carousel-next aria-label="Siguiente">›</button>
+
+            <div class="carousel-dots" role="tablist" aria-label="Paginación" data-carousel-dots></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="trust section-sm">
+      <div class="container trust-grid" data-animate>
+        <div class="trust-item">
+          <p class="trust-title">Enfoque</p>
+          <p class="trust-desc">Identificar parámetros del terreno para modelar procesos geotécnicos.</p>
+        </div>
+        <div class="trust-item">
+          <p class="trust-title">Calidad</p>
+          <p class="trust-desc">Muestreo y verificación de resultados según requerimientos del proyecto.</p>
+        </div>
+        <div class="trust-item">
+          <p class="trust-title">Tecnología</p>
+          <p class="trust-desc">Tecnología que avanza para entregar información útil.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="services" class="section">
+      <div class="container">
+        <header class="section-header" data-animate>
+          <h2>Servicios</h2>
+          <p>Basado en la estructura del sitio actual de D’GEO. Ajuste el copy exacto del sitio si aplica.</p>
+        </header>
+
+        <div class="cards-grid">
+          <article class="card" data-animate tabindex="0">
+            <div class="card-icon" aria-hidden="true">⛏️</div>
+            <h3>Investigación Geotécnica</h3>
+            <p>Estudio del terreno para definir parámetros físicos y mecánicos <em>(texto por confirmar)</em>.</p>
+            <a class="card-link" href="#contact">Cotizar este servicio →</a>
+          </article>
+
+          <article class="card" data-animate tabindex="0">
+            <div class="card-icon" aria-hidden="true">🧪</div>
+            <h3>Laboratorio</h3>
+            <p>Ensayos y control de calidad <em>(por confirmar según servicios del sitio)</em>.</p>
+            <a class="card-link" href="#contact">Solicitar información →</a>
+          </article>
+
+          <article class="card" data-animate tabindex="0">
+            <div class="card-icon" aria-hidden="true">🏗️</div>
+            <h3>Diseño y Construcción</h3>
+            <p>Soluciones para ejecución del proyecto <em>(texto por confirmar)</em>.</p>
+            <a class="card-link" href="#contact">Hablar con un asesor →</a>
+          </article>
+
+          <article class="card" data-animate tabindex="0">
+            <div class="card-icon" aria-hidden="true">💡</div>
+            <h3>Innovación</h3>
+            <p>Innovar para mejorar el proceso <em>(texto por confirmar)</em>.</p>
+            <a class="card-link" href="#projects">Ver ejemplos →</a>
+          </article>
+
+          <article class="card" data-animate tabindex="0">
+            <div class="card-icon" aria-hidden="true">📡</div>
+            <h3>Monitoreo</h3>
+            <p>Seguimiento y verificación para decisiones oportunas <em>(por confirmar)</em>.</p>
+            <a class="card-link" href="#contact">Solicitar cotización →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS / CAROUSEL -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <header class="section-header" data-animate>
+          <h2>Casos / Proyectos</h2>
+          <p>Contenido visual basado en Instagram oficial (sin inventar clientes ni cifras).</p>
+        </header>
+
+        <div class="carousel carousel--wide" data-carousel aria-label="Carrusel de proyectos">
+          <div class="carousel-track" data-carousel-track>
+            <article class="carousel-slide project-slide">
+              <img src="assets/caso-exito.jpg" alt="Caso de éxito Green Park Free Zone" loading="lazy" />
+              <div class="project-body">
+                <h3>Green Park Free Zone</h3>
+                <p>Proyecto de construcción de naves industriales <em>(texto basado en Instagram)</em>.</p>
+                <div class="tags">
+                  <span class="tag">Caso de éxito</span>
+                  <span class="tag">Laboratorio en sitio</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="carousel-slide project-slide">
+              <img src="assets/green-park.jpg" alt="Descripción del proyecto Green Park" loading="lazy" />
+              <div class="project-body">
+                <h3>Green Park</h3>
+                <p>Laboratorio en sitio para avanzar más rápido en el proceso constructivo.</p>
+                <div class="tags">
+                  <span class="tag">Calidad</span>
+                  <span class="tag">Ejecución</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="carousel-slide project-slide">
+              <img src="assets/cilindros.jpg" alt="Control de calidad y verificación de muestras" loading="lazy" />
+              <div class="project-body">
+                <h3>Control de calidad</h3>
+                <p>Verificación de muestras en distintos días (3, 7, 14 y 28).</p>
+                <div class="tags">
+                  <span class="tag">Ensayos</span>
+                  <span class="tag">Seguimiento</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="carousel-slide project-slide">
+              <img src="assets/para-proteger.jpg" alt="Imagen aérea de obra: para proteger" loading="lazy" />
+              <div class="project-body">
+                <h3>Para proteger</h3>
+                <p>Material visual de obra y contexto del proyecto <em>(por confirmar)</em>.</p>
+                <div class="tags">
+                  <span class="tag">Obra</span>
+                  <span class="tag">Campo</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button class="carousel-btn prev" type="button" data-carousel-prev aria-label="Anterior">‹</button>
+          <button class="carousel-btn next" type="button" data-carousel-next aria-label="Siguiente">›</button>
+          <div class="carousel-dots" role="tablist" aria-label="Paginación" data-carousel-dots></div>
+        </div>
+
+        <div class="section-actions" data-animate>
+          <a class="btn btn-secondary" href="https://www.instagram.com/dgeo_soluciones" target="_blank" rel="noopener">
+            Ver más en Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-copy" data-animate>
+          <header class="section-header">
+            <h2>Sobre Nosotros</h2>
+            <p>
+              Con el objetivo de identificar y definir características físico-mecánicas de suelos o macizos rocosos,
+              y determinar parámetros para modelar procesos geotécnicos existentes en cada proyecto.
+            </p>
+          </header>
+
+          <div class="about-points">
+            <div class="mini-card">
+              <h3>Terreno</h3>
+              <p>Evaluación técnica basada en condiciones reales del proyecto.</p>
+            </div>
+            <div class="mini-card">
+              <h3>Calidad</h3>
+              <p>Control de calidad para evitar pausas en obra <em>(texto basado en Instagram)</em>.</p>
+            </div>
+            <div class="mini-card">
+              <h3>Protección</h3>
+              <p>Información útil para proteger estructuras y decisiones.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-media" data-animate>
+          <figure class="media-card">
+            <img src="assets/objetivo.jpg" alt="Objetivo de D’GEO en geotecnia" loading="lazy" />
+            <figcaption>Objetivo y enfoque (Instagram D’GEO)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contact" class="section alt">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-animate>
+          <header class="section-header">
+            <h2>Contacto</h2>
+            <p>Solicite una cotización o haga una consulta. Respuesta rápida por correo o WhatsApp.</p>
+          </header>
+
+          <div class="contact-actions">
+            <a class="btn btn-secondary" href="https://wa.me/0000000000" target="_blank" rel="noopener">
+              Hablar por WhatsApp
+            </a>
+
+            <a class="btn btn-ghost" href="mailto:contacto@dgeosoluciones.com?subject=Cotizaci%C3%B3n%20-%20D%E2%80%99GEO%20Soluciones">
+              Enviar correo
+            </a>
+          </div>
+
+          <div class="contact-info" data-animate>
+            <p><strong>Correo:</strong> contacto@dgeosoluciones.com <em>(por confirmar)</em></p>
+            <p><strong>Teléfono:</strong> +000 0000 0000 <em>(por confirmar)</em></p>
+          </div>
+
+          <div class="note" data-animate>
+            <p><strong>Tip:</strong> si querés conversión más alta, agregá el WhatsApp real y un horario de atención.</p>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap" data-animate>
+          <form id="contactForm" class="form" novalidate>
+            <div class="form-row">
+              <label for="name">Nombre</label>
+              <input id="name" name="name" type="text" required placeholder="Ej: Juan Pérez" />
+              <p class="field-error" data-error-for="name"></p>
+            </div>
+
+            <div class="form-row">
+              <label for="email">Correo</label>
+              <input id="email" name="email" type="email" required placeholder="ejemplo@correo.com" />
+              <p class="field-error" data-error-for="email"></p>
+            </div>
+
+            <div class="form-row">
+              <label for="service">Servicio de interés</label>
+              <select id="service" name="service" required>
+                <option value="">Seleccione una opción</option>
+                <option>Investigación Geotécnica</option>
+                <option>Laboratorio</option>
+                <option>Diseño y Construcción</option>
+                <option>Innovación</option>
+                <option>Monitoreo</option>
+                <option>Otro</option>
+              </select>
+              <p class="field-error" data-error-for="service"></p>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Cuéntenos sobre su proyecto..."></textarea>
+              <p class="field-error" data-error-for="message"></p>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Generar correo</button>
+              <button class="btn btn-secondary" type="button" id="copyMessageBtn">Copiar mensaje</button>
+            </div>
+
+            <p class="form-hint">Este formulario no envía datos a un servidor. Genera un correo con <code>mailto:</code>.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand"><strong>D’GEO Soluciones</strong></p>
+        <p class="muted">Geotecnia • Laboratorio • Construcción</p>
+      </div>
+
+      <div>
+        <p class="footer-title">Navegación</p>
+        <a href="#services">Servicios</a>
+        <a href="#projects">Casos</a>
+        <a href="#about">Sobre nosotros</a>
+        <a href="#contact">Contacto</a>
+      </div>
+
+      <div>
+        <p class="footer-title">Redes</p>
+        <a href="https://www.instagram.com/dgeo_soluciones" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="muted">© <span id="year"></span> D’GEO Soluciones.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
